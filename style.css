@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background: #2c3e50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.links a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.links a:hover {
+    color: #fff;
+}
+
+/* ===== Header ===== */
+.header {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600');
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header h1 {
+    color: #fff;
+    font-size: 48px;
+}
+
+
+h2 {
+    margin: 30px;
+    color: #2c3e50;
+    border-bottom: 3px solid #2c3e50;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+table {
+    margin: 30px;
+    border-collapse: collapse;
+    width: 90%;
+}
+
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background: #2c3e50;
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+form {
+    margin: 30px;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 8px 20px;
+    background: #2c3e50;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+select {
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+.error {
+    margin: 30px;
+    color: #c0392b;
+    font-weight: bold;
+}
